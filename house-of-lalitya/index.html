@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>House of Lalitya — Ladies' Fashion &amp; Heritage Boutique</title>
+  <meta name="description" content="House of Lalitya — elegant, feminine ladies' fashion &amp; heritage boutique. Handwoven sarees, chikankari kurtis, dresses, western wear, ethnic couture, party wear and luxury nightwear.">
+  <meta name="theme-color" content="#FBF7F4">
+  <meta property="og:title" content="House of Lalitya — Ladies' Fashion &amp; Heritage Boutique">
+  <meta property="og:description" content="Shop curated sarees, kurtis, dresses, western wear, ethnic couture, party wear and luxury nightwear.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/img/hero_lalitya_editorial.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/assets/img/logo-192.png">
+  <link rel="preload" href="/assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/img/hero_lalitya_editorial.webp" as="image">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div>
+      <img class="mark" src="/assets/img/logo-192.png" alt="">
+      <div class="word">House of Lalitya</div>
+    </div>
+  </div>
+
+  <a href="#app" class="sr-only">Skip to content</a>
+
+  <div class="announce no-print" role="region" aria-label="Announcements">
+    <div class="track" id="announceTrack"></div>
+  </div>
+
+  <header class="site-header no-print" id="siteHeader">
+    <div class="container header-inner">
+      <div class="nav-left">
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h16"/></svg>
+        </button>
+        <a href="/" class="nav-link" data-nav="/">Home</a>
+        <a href="/shop" class="nav-link" data-nav="/shop" id="shopNav">Shop</a>
+        <a href="/collections" class="nav-link" data-nav="/collections">Collections</a>
+        <a href="/shop?sort=new" class="nav-link" data-nav="new">New In</a>
+        <a href="/about" class="nav-link" data-nav="/about">Our Story</a>
+      </div>
+      <a href="/" class="brand" aria-label="House of Lalitya home">
+        <img src="/assets/img/logo-192.png" alt="" width="46" height="46">
+        <span class="name">House of Lalitya<small>Elegant · Feminine · You</small></span>
+      </a>
+      <div class="nav-right">
+        <button class="search-pill" id="searchOpen" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Search sarees, kurtis…</span><kbd>/</kbd>
+        </button>
+        <a href="/account" class="icon-btn hide-s" aria-label="Account" id="accountBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a href="/wishlist" class="icon-btn hide-s" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-9.2-9.4C1.6 7 3.9 4 7.2 4c2 0 3.5 1.1 4.8 2.8C13.3 5.1 14.8 4 16.8 4c3.3 0 5.6 3 4.4 6.6C19.5 15.4 12 20 12 20Z"/></svg>
+          <span class="badge" id="wishCount">0</span>
+        </a>
+        <button class="icon-btn" id="cartOpen" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+    <div class="mega" id="megaMenu"></div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer no-print" id="siteFooter"></footer>
+
+  <!-- overlays -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true"></aside>
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true"></div>
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-label="Search" aria-hidden="true"></div>
+  <div class="modal-wrap" id="modalRoot"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <nav class="tabbar no-print" id="tabbar" aria-label="Quick navigation"></nav>
+  <a class="wa-float no-print" id="waFloat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
+  <noscript><p style="padding:40px;text-align:center">Please enable JavaScript to shop House of Lalitya.</p></noscript>
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

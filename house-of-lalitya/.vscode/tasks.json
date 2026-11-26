@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run House of Lalitya preview",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$root = 'C:\\Repos\\HouseOfLalitya\\house-of-lalitya'; $listener = New-Object System.Net.HttpListener; $listener.Prefixes.Add('http://127.0.0.1:3000/'); $listener.Start(); Write-Output 'Serving on http://localhost:3000'; while ($listener.IsListening) { $context = $listener.GetContext(); $relative = [Uri]::UnescapeDataString($context.Request.Url.AbsolutePath.TrimStart('/')); if ([string]::IsNullOrWhiteSpace($relative)) { $relative = 'index.html' }; $file = [IO.Path]::GetFullPath((Join-Path $root $relative)); if (-not $file.StartsWith([IO.Path]::GetFullPath($root), [StringComparison]::OrdinalIgnoreCase) -or -not (Test-Path -LiteralPath $file -PathType Leaf)) { $file = Join-Path $root 'index.html' }; $extension = [IO.Path]::GetExtension($file).ToLowerInvariant(); $types = @{'.html'='text/html; charset=utf-8';'.js'='text/javascript; charset=utf-8';'.css'='text/css; charset=utf-8';'.json'='application/json; charset=utf-8';'.svg'='image/svg+xml';'.png'='image/png';'.jpg'='image/jpeg';'.jpeg'='image/jpeg';'.webp'='image/webp';'.ico'='image/x-icon';'.woff2'='font/woff2'}; if ($types.ContainsKey($extension)) { $context.Response.ContentType = $types[$extension] }; $bytes = [IO.File]::ReadAllBytes($file); $context.Response.ContentLength64 = $bytes.Length; $context.Response.OutputStream.Write($bytes, 0, $bytes.Length); $context.Response.Close() }"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
