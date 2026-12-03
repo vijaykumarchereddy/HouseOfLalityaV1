@@ -31,11 +31,11 @@ supabase/seed.sql      8 categories, 3 collections, 32 products, coupons
    *(Or with git: `git init && git add . && git commit -m "House of Lalitya" && git branch -M main && git remote add origin <repo-url> && git push -u origin main`)*
 
 ## Step 2 — Supabase (database)
-1. [supabase.com](https://supabase.com) → **New project** (region: **Mumbai**).
-2. **SQL Editor → New query** → paste all of `supabase/schema.sql` → **Run**. Then paste `supabase/seed.sql` → **Run**.
+1. Use the active Supabase project **vijay** (`odzzfbzmtvqaanqhfgvv`, region: **Australia — Sydney**). Its Project URL is `https://odzzfbzmtvqaanqhfgvv.supabase.co`.
+2. If the schema has not already been installed in this project, use **SQL Editor → New query** to run `supabase/schema.sql`, then run `supabase/seed.sql` to add the sample catalogue. Do not rerun the seed if you have already customized catalogue records.
 3. **Authentication → URL Configuration** → **Site URL** = your Vercel URL (after Step 3), and add `https://YOUR-SITE/**` to **Redirect URLs**.
 4. *(Optional)* **Authentication → Sign In / Providers → Email** → turn off "Confirm email" if customers should log in instantly.
-5. **Project Settings → API Keys** → copy: **Project URL**, **anon / publishable key**, and **service_role / secret key** (keep this one private!).
+5. **Project Settings → API Keys** → copy the **anon / publishable key** and **service_role / secret key** (keep this one private!). The project URL is configured in the app.
 
 ## Step 3 — Vercel (hosting)
 1. [vercel.com](https://vercel.com) → **Add New → Project** → **Import** your GitHub repo. Framework preset: **Other**. Leave build settings empty.
@@ -43,7 +43,7 @@ supabase/seed.sql      8 categories, 3 collections, 32 products, coupons
 
 | Name | Value |
 |---|---|
-| `SUPABASE_URL` | Project URL |
+| `SUPABASE_URL` | `https://odzzfbzmtvqaanqhfgvv.supabase.co` |
 | `SUPABASE_ANON_KEY` | anon / publishable key |
 | `SUPABASE_SERVICE_ROLE_KEY` | service_role / secret key — **server-only**, used just to create admin accounts |
 | `ADMIN_SETUP_CODE` | any secret phrase you invent, e.g. `lalitya-owner-7419` |

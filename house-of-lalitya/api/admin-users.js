@@ -10,7 +10,7 @@
 const crypto = require("crypto");
 
 const env = process.env;
-const SUPABASE_URL = (env.SUPABASE_URL || env.NEXT_PUBLIC_SUPABASE_URL || "").replace(/\/+$/, "");
+const SUPABASE_URL = (env.SUPABASE_URL || env.NEXT_PUBLIC_SUPABASE_URL || "https://odzzfbzmtvqaanqhfgvv.supabase.co").replace(/\/+$/, "");
 const SERVICE_KEY = env.SUPABASE_SERVICE_ROLE_KEY || env.SUPABASE_SECRET_KEY || "";
 const SETUP_CODE = env.ADMIN_SETUP_CODE || "";
 

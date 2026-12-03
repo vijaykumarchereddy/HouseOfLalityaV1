@@ -1,17 +1,17 @@
 // =====================================================================
 //  HOUSE OF LALITYA — site configuration
 //
-//  Supabase keys: EITHER set SUPABASE_URL + SUPABASE_ANON_KEY as
-//  Environment Variables in Vercel (recommended — read by /api/config),
-//  OR paste them below. The anon key is safe to expose (security is
-//  enforced by Row Level Security in supabase/schema.sql).
+//  The Supabase project URL is configured below. Set SUPABASE_ANON_KEY as
+//  an Environment Variable in Vercel (recommended — read by /api/config),
+//  or paste the public anon key below. Security is enforced by Row Level
+//  Security in supabase/schema.sql.
 //  NEVER put the service_role key here.
 //
 //  If no keys are found, the site runs in DEMO MODE (data is stored
 //  in the browser only) so you can preview everything immediately.
 // =====================================================================
 export const CONFIG = {
-  supabaseUrl: "",       // e.g. "https://abcdxyz.supabase.co"
+  supabaseUrl: "https://odzzfbzmtvqaanqhfgvv.supabase.co",
   supabaseAnonKey: "",   // e.g. "eyJhbGciOiJI..."
 
   store: {
