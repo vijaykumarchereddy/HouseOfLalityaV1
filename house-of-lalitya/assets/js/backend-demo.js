@@ -15,8 +15,8 @@ function freshDb() {
   return {
     seq: 1000,
     users: [
-      { id: "demo-admin", email: "admin@houseoflalitya.in", password: "Admin@123", fullName: "Lalitya Admin", phone: "9820455120", role: "admin", createdAt: now() },
-      { id: "demo-ananya", email: "ananya@example.com", password: "Lalitya@123", fullName: "Ananya Deshmukh", phone: "9820012345", role: "customer", createdAt: now() },
+      { id: "demo-admin", email: "admin@houseoflalitya.in", password: "Admin@123", fullName: "Lalitya Admin", phone: "9346421486", role: "admin", createdAt: now() },
+      { id: "demo-ananya", email: "ananya@example.com", password: "Lalitya@123", fullName: "Ananya Deshmukh", phone: "9346421486", role: "customer", createdAt: now() },
     ],
     categories: clone(SEED.categories),
     collections: clone(SEED.collections),
@@ -24,7 +24,7 @@ function freshDb() {
     reviews: clone(SEED.reviews),
     coupons: clone(SEED.coupons),
     addresses: [
-      { id: uuid(), userId: "demo-ananya", label: "Home", fullName: "Ananya Deshmukh", phone: "9820012345", line1: "Flat 702, Sea Breeze Apartments", line2: "Carter Road, Bandra West", city: "Mumbai", state: "Maharashtra", pincode: "400050", country: "India", isDefault: true },
+      { id: uuid(), userId: "demo-ananya", label: "Home", fullName: "Ananya Deshmukh", phone: "9346421486", line1: "10-32-5/c", line2: "Cooperative Colony, Christina Peta 7th Line", city: "Kavali", state: "Andhra Pradesh", pincode: "524201", country: "India", isDefault: true },
     ],
     wishlist: [],
     orders: [],

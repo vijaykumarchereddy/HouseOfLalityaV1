@@ -17,10 +17,10 @@ export const CONFIG = {
   store: {
     name: "House of Lalitya",
     tagline: "Elegant · Feminine · You",
-    phone: "+91 98204 55120",
-    whatsapp: "919820455120",               // country code + number, no "+" or spaces
+    phone: "+91 93464 21486",
+    whatsapp: "919346421486",               // country code + number, no "+" or spaces
     email: "concierge@houseoflalitya.in",
-    address: "24 Pali Hill Road, Bandra West, Mumbai 400050, Maharashtra, India",
+    address: "10-32-5/c, Cooperative Colony, Christina Peta 7th Line, Kavali, Nellore District, Andhra Pradesh 524201",
     hours: "Mon–Sat, 10 AM – 7 PM",
     gstin: "27AABCH8812K1Z5",
     instagram: "https://instagram.com/",

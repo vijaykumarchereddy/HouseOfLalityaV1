@@ -73,7 +73,7 @@ export default async function product({ params }) {
           <button class="btn" data-add ${sold ? "disabled" : ""}>${sold ? "Sold out" : "Add to bag"} <span class="arrow"></span></button>
           <button class="heart-lg ${state.wishlist.has(p.id) ? "on" : ""}" data-wish aria-label="Save to wishlist">${icon("heart")}</button>
         </div>
-        ${sold ? `<a class="btn btn-outline btn-block" style="margin-top:10px" target="_blank" rel="noopener" href="${waLink(`Hi! Please notify me when "${p.name}" (${p.sku}) is back in stock.`)}">Notify me on WhatsApp</a>`
+        ${sold ? `<a class="btn btn-outline btn-block" style="margin-top:10px" target="_blank" rel="noopener" href="${waLink(`Hi! Please notify me when "${p.name}" (${p.sku}) is back in stock.`, "919346421486")}">Notify me on WhatsApp</a>`
           : `<button class="btn btn-rose btn-block" data-buynow style="margin-top:10px;height:56px">Buy it now</button>`}
 
         <div class="assure">
@@ -93,7 +93,7 @@ export default async function product({ params }) {
           <div class="acc-item"><button type="button" data-acc>Fabric &amp; care <i></i></button><div class="acc-body"><div>${p.fabricDetails ? `<p><b>Fabric:</b> ${esc(p.fabricDetails)}</p>` : ""}${p.careInstructions ? `<p><b>Care:</b> ${esc(p.careInstructions)}</p>` : ""}<p class="muted">Handcrafted pieces may carry slight irregularities in weave or colour — the signature of the artisan's hand.</p></div></div></div>
           <div class="acc-item"><button type="button" data-acc>Shipping &amp; exchange <i></i></button><div class="acc-body"><div><p>Dispatched within 24–48 hours of order confirmation. Delivery in 2–7 working days across India. Free shipping on orders above ${inr(S.freeShippingThreshold)}, otherwise ${inr(S.shippingFee)}.</p><p>Size exchange within ${S.returnDays} days of delivery for unworn pieces with tags. <a class="accent" href="/shipping-returns">Full policy</a></p></div></div></div>
         </div>
-        <a class="btn btn-ghost" style="margin-top:14px;padding-left:0" target="_blank" rel="noopener" href="${waLink(`Hi! I have a question about "${p.name}" (${p.sku}).`)}">${icon("phone")} Ask a stylist about this piece</a>
+        <a class="btn btn-ghost" style="margin-top:14px;padding-left:0" target="_blank" rel="noopener" href="${waLink(`Hi! I have a question about "${p.name}" (${p.sku}).`, "919346421486")}">${icon("phone")} Ask a stylist about this piece</a>
       </div>
     </div>
   </section>

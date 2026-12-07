@@ -21,8 +21,8 @@ export async function about() {
       <div>
         <span class="eyebrow">Since 2026</span>
         <h2 class="h1 split" style="margin:14px 0 18px">Tailored for every chapter of femininity</h2>
-        <p class="lead reveal">House of Lalitya was born in Mumbai from a love of India's living textile traditions — the slow rhythm of a Banarasi loom, the delicate shadow-work of Lucknowi chikankari, the gleam of hand-laid zardozi.</p>
-        <p class="lead reveal">We work directly with weaver and embroidery families across Varanasi, Lucknow, Kanchipuram and Jaipur, then refine every silhouette in our Bandra studio so it fits the way modern women live — from boardrooms to sangeet nights.</p>
+        <p class="lead reveal">House of Lalitya was born in Kavali from a love of India's living textile traditions — the slow rhythm of a Banarasi loom, the delicate shadow-work of Lucknowi chikankari, the gleam of hand-laid zardozi.</p>
+        <p class="lead reveal">We work directly with weaver and embroidery families across Varanasi, Lucknow, Kanchipuram and Jaipur, then refine every silhouette in our Kavali studio so it fits the way modern women live — from boardrooms to sangeet nights.</p>
         <div class="story-points reveal">
           <div><b data-countup="40" data-suffix="+">0</b><span>Artisan families we partner with</span></div>
           <div><b data-countup="8">0</b><span>Curated categories</span></div>
@@ -34,7 +34,7 @@ export async function about() {
     </div></section>
     <section class="section" style="padding-top:0"><div class="container perks reveal">
       <div class="perk"><i>${icon("sparkle")}</i><div><b>Authentic handloom</b><span>Honest fabric notes, always</span></div></div>
-      <div class="perk"><i>${icon("scissors")}</i><div><b>Studio-finished</b><span>Every seam checked in Mumbai</span></div></div>
+      <div class="perk"><i>${icon("scissors")}</i><div><b>Studio-finished</b><span>Every seam checked in Kavali</span></div></div>
       <div class="perk"><i>${icon("heart")}</i><div><b>Artisan first</b><span>Fair, long-term partnerships</span></div></div>
       <div class="perk"><i>${icon("phone")}</i><div><b>Personal styling</b><span>WhatsApp a stylist anytime</span></div></div>
     </div></section>

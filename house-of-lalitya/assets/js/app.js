@@ -79,7 +79,7 @@ function renderFooter() {
       <div class="footer-grid">
         <div>
           <a href="/" class="brand"><img src="/assets/img/logo-192.png" alt="" width="46" height="46"><span class="name">House of Lalitya<small>${esc(S.tagline)}</small></span></a>
-          <p style="margin:20px 0 0;max-width:38ch;font-size:14px">Heritage handlooms and modern silhouettes, tailored for every chapter of femininity. Designed in Mumbai, crafted across India.</p>
+          <p style="margin:20px 0 0;max-width:38ch;font-size:14px">At House of Lalitya, we believe fashion is more than just clothing. It’s a way to express your personality, confidence, and unique style. Proudly designed in Kavali and beautifully crafted across India.</p>
           <div class="socials">
             <a href="${esc(S.instagram)}" target="_blank" rel="noopener" aria-label="Instagram">${icon("instagram")}</a>
             <a href="${waLink("Hello House of Lalitya!")}" target="_blank" rel="noopener" aria-label="WhatsApp">${WA_ICON}</a>

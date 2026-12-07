@@ -240,7 +240,7 @@ export async function orderDetail({ params }) {
         ${o.status === "delivered" ? `<button class="btn btn-outline btn-sm" data-return="${esc(o.id)}">Request exchange / return</button>` : ""}
         ${!["cancelled", "rejected", "pending"].includes(o.status) ? `<a class="btn btn-ghost btn-sm" href="/invoice/${esc(o.id)}">${icon("printer")} Invoice</a>` : ""}
         <button class="btn btn-ghost btn-sm" data-reorder="${encodeURIComponent(JSON.stringify(o.items))}">${icon("refresh")} Buy again</button>
-        <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="${waLink(`Hi! I have a question about my order #${o.orderNumber}.`)}">Need help?</a>
+        <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="${waLink(`Hi! I have a question about my order #${o.orderNumber}.`, "919346421486")}">Need help?</a>
       </div>
     </div>
     <div class="card">

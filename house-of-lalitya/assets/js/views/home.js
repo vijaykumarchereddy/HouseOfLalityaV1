@@ -29,12 +29,12 @@ export default async function home() {
   <section class="hero" data-hero>
     <div class="container">
       <div class="hero-top">
-        <h1 class="display hero-title" aria-label="Draped in heritage, tailored for you">
-          <span class="line"><span>Draped in heritage,</span></span>
-          <span class="line"><span>tailored <span class="pill-img"><img src="${IMG("cat_silk_sarees-sm")}" alt=""></span> for <span class="pill-img badge-ic">${icon("sparkle")}</span> <span class="accent">you</span></span></span>
+        <h1 class="display hero-title" aria-label="Welcome to House of Lalitya. Where Every Outfit Tells a Beautiful Story!">
+          <span class="line"><span>Welcome to House of Lalitya <span class="accent">💕</span></span></span>
+          <span class="line"><span>Where Every Outfit Tells a Beautiful Story!</span></span>
         </h1>
         <div class="hero-side reveal" style="--d:.3s">
-          <p>Handwoven Banarasi, Lucknowi chikankari and modern silhouettes — curated in Mumbai for every chapter of your story.</p>
+          <p>Handwoven Banarasi, Lucknowi chikankari and modern silhouettes — curated in Kavali for every chapter of your story.</p>
           <div class="stars-row">
             <div class="avatars"><span><img src="${IMG("cat_designer_kurtis-sm")}" alt=""></span><span><img src="${IMG("cat_floral_dresses-sm")}" alt=""></span><span><img src="${IMG("cat_chic_tops-sm")}" alt=""></span></div>
             <span><b>4.8 ★</b> loved by 1,200+ women</span>
@@ -140,7 +140,7 @@ export default async function home() {
       <div class="panel-sage reveal">
         <div class="row">
           <h2 class="title-caps split" style="font-size:clamp(30px,4.2vw,58px);line-height:1;margin:0">Elevate your wardrobe with heirloom finds</h2>
-          <p class="muted" style="margin:0">Every Lalitya piece is finished by hand — zari woven in Varanasi, chikankari threaded in Lucknow, and fittings perfected in our Mumbai atelier.</p>
+          <p class="muted" style="margin:0">Every Lalitya piece is finished by hand — zari woven in Varanasi, chikankari threaded in Lucknow, and fittings perfected in our Kavali atelier.</p>
         </div>
         <div style="position:relative">
           <a href="/about" class="spin-badge" aria-label="Read our story">
@@ -195,7 +195,7 @@ export default async function home() {
       <div>
         <span class="eyebrow">The atelier story</span>
         <h2 class="h1 split" style="margin:14px 0 18px">Tailored for every chapter of femininity</h2>
-        <p class="lead reveal">House of Lalitya began with a simple belief — that heritage craft deserves a modern wardrobe. We partner with weaver families across Varanasi, Lucknow and Kanchipuram, and finish every piece in our Mumbai studio.</p>
+        <p class="lead reveal">House of Lalitya began with a simple belief — that heritage craft deserves a modern wardrobe. We partner with weaver families across Varanasi, Lucknow and Kanchipuram, and finish every piece in our Kavali studio.</p>
         <div class="story-points reveal">
           <div><b>Authentic handloom</b><span>Pure silk, real zari, honest fabric notes.</span></div>
           <div><b>Thoughtful fits</b><span>Detailed size guide &amp; free alterations advice.</span></div>
@@ -212,7 +212,7 @@ export default async function home() {
       <div class="section-head center"><span class="eyebrow">Kind words</span><h2 class="title-caps split">From our inner circle</h2></div>
       <div class="quotes">
         ${[
-          ["The Gulabi Katan saree looked even richer in person. The zari has the softest rose-gold glow — I got compliments all evening.", "Ananya Deshmukh", "Mumbai · Verified buyer"],
+          ["The Gulabi Katan saree looked even richer in person. The zari has the softest rose-gold glow — I got compliments all evening.", "Ananya Deshmukh", "Kavali · Verified buyer"],
           ["Ordered a chikankari set for my mother. Beautiful packaging, quick delivery and the fit was exactly as the size guide said.", "Riya Sharma", "Bengaluru · Verified buyer"],
           ["Their WhatsApp stylist helped me pick my sangeet look in ten minutes. The sequin gown is a total showstopper!", "Ishita Mehra", "Delhi · Verified buyer"],
         ].map(([q, n, w], i) => `<figure class="quote reveal" style="--d:${i * 0.1}s"><div class="stars">${"★★★★★"}</div><blockquote>“${q}”</blockquote><figcaption class="who"><i>${n[0]}</i><span><b>${n}</b><span>${w}</span></span></figcaption></figure>`).join("")}
