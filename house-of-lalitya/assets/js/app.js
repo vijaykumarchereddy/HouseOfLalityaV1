@@ -106,7 +106,7 @@ function renderFooter() {
       <div class="footer-bottom">
         <span>© ${new Date().getFullYear()} ${esc(S.name)}. All rights reserved.</span>
         <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/shipping-returns">Returns</a><a href="/admin">Admin</a></span>
-        <span>Pay on delivery · Cash / UPI</span>
+        <span>Payment arranged by phone or WhatsApp before dispatch</span>
       </div>
     </div>`;
   $("#siteFooter [data-sizeguide]").addEventListener("click", sizeGuide);

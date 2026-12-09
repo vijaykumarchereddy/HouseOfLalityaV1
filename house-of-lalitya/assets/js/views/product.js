@@ -79,7 +79,7 @@ export default async function product({ params }) {
         <div class="assure">
           <div>${icon("truck")}Free shipping<br>over ${inr(S.freeShippingThreshold)}</div>
           <div>${icon("refresh")}${S.returnDays}-day easy<br>size exchange</div>
-          <div>${icon("wallet")}Pay on delivery<br>Cash / UPI</div>
+          <div>${icon("wallet")}Payment arranged<br>before dispatch</div>
         </div>
 
         <div class="card" style="margin-top:16px;padding:18px">
@@ -232,7 +232,7 @@ export default async function product({ params }) {
         const metro = ["11", "40", "41", "56", "60", "70", "50"].includes(v.slice(0, 2));
         const a = new Date(); const b = new Date();
         a.setDate(a.getDate() + (metro ? 2 : 4)); b.setDate(b.getDate() + (metro ? 4 : 7));
-        out.innerHTML = `<span style="color:var(--success)">✓ Delivers to ${esc(v)}</span> — expected <b>${fmtDate(a, { day: "numeric", month: "short" })} – ${fmtDate(b, { day: "numeric", month: "short" })}</b>. Pay on delivery available.`;
+        out.innerHTML = `<span style="color:var(--success)">✓ Delivers to ${esc(v)}</span> — expected <b>${fmtDate(a, { day: "numeric", month: "short" })} – ${fmtDate(b, { day: "numeric", month: "short" })}</b>. Payment will be arranged before dispatch.`;
       });
 
       // review submit

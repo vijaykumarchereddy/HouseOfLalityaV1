@@ -231,7 +231,7 @@ export async function orderDetail({ params }) {
     <a href="/account/orders" class="link-underline" style="font-size:11px">← All orders</a>
     <div class="card" style="margin-top:16px">
       <div class="card-title" style="flex-wrap:wrap"><span>Order #${esc(o.orderNumber)}</span>${statusBadge(o.status)}</div>
-      <p class="muted" style="margin:-8px 0 0;font-size:13px">Placed ${fmtDateTime(o.createdAt)} · Pay on delivery</p>
+      <p class="muted" style="margin:-8px 0 0;font-size:13px">Placed ${fmtDateTime(o.createdAt)} · Payment arranged by our team before dispatch</p>
       ${orderTimeline(o)}
       ${o.status === "pending" ? `<div class="form-ok" style="background:#FFF4E0;color:#9A6212">Our team is reviewing your order and will confirm it shortly by phone/WhatsApp.</div>` : ""}
       ${o.status === "return_requested" ? `<div class="form-ok" style="background:#FDF0E6;color:#B5651D">Return/exchange requested: ${esc(o.returnReason)}. We'll be in touch within 24 hours.</div>` : ""}
@@ -286,7 +286,7 @@ export async function invoice({ params }) {
       <div class="invoice">
         <div class="head">
           <div style="display:flex;gap:16px;align-items:center"><img src="/assets/img/logo-192.png" alt=""><div><b style="font-family:var(--serif);font-size:26px;color:var(--wine)">${esc(S.name)}</b><div class="muted" style="font-size:12px;max-width:300px">${esc(S.address)}<br>GSTIN: ${esc(S.gstin)} · ${esc(S.phone)}</div></div></div>
-          <div style="text-align:right"><b style="font-family:var(--serif);font-size:30px">Tax Invoice</b><div style="font-size:13px">Invoice # INV-${esc(o.orderNumber)}<br>Order date: ${fmtDate(o.createdAt)}<br>Payment: Pay on delivery</div></div>
+          <div style="text-align:right"><b style="font-family:var(--serif);font-size:30px">Tax Invoice</b><div style="font-size:13px">Invoice # INV-${esc(o.orderNumber)}<br>Order date: ${fmtDate(o.createdAt)}<br>Payment: Arranged by phone/WhatsApp before dispatch</div></div>
         </div>
         <div class="form-grid" style="font-size:13.5px">
           <div><b>Billed / shipped to</b><br>${esc(a.fullName || o.customerName)}<br>${addressText(a)}<br>${esc(a.phone || o.customerPhone)} · ${esc(o.customerEmail)}</div>

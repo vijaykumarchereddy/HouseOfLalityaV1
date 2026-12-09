@@ -304,7 +304,7 @@ export async function adminOrder({ params }) {
     pending: `Hello ${o.customerName}! This is House of Lalitya. We've received your order #${o.orderNumber} for ${inr(o.total)}. Could you please confirm your delivery address so we can accept it?`,
     confirmed: `Hello ${o.customerName}! Your House of Lalitya order #${o.orderNumber} is confirmed ✨ We're preparing your pieces and will share tracking soon.`,
     packed: `Hello ${o.customerName}! Your order #${o.orderNumber} is packed and will ship shortly.`,
-    shipped: `Hello ${o.customerName}! Your order #${o.orderNumber} has been shipped. ${o.adminNote || ""} Please keep ${inr(o.total)} ready (cash/UPI) on delivery.`,
+    shipped: `Hello ${o.customerName}! Your order #${o.orderNumber} has been shipped. ${o.adminNote || ""} We have arranged the payment of ${inr(o.total)} with you before dispatch.`,
     delivered: `Hello ${o.customerName}! We hope you love your House of Lalitya pieces 💕 We'd be grateful for a review!`,
   }[o.status] || `Hello ${o.customerName}! Regarding your House of Lalitya order #${o.orderNumber}:`;
   const phone = "91" + String(o.customerPhone).replace(/\D/g, "").slice(-10);
@@ -340,7 +340,7 @@ export async function adminOrder({ params }) {
         <div>
           <div class="panel"><div class="panel-head"><h3>Customer</h3></div>
             <div style="display:flex;gap:12px;align-items:center;margin-bottom:14px"><span style="width:46px;height:46px;border-radius:50%;background:var(--blush);color:var(--wine);display:grid;place-items:center;font-family:var(--serif);font-size:20px;font-weight:600">${esc(initials(o.customerName))}</span><div><b>${esc(o.customerName)}</b><div class="muted" style="font-size:12.5px">${custOrders.length} order${custOrders.length === 1 ? "" : "s"} · ${inr(custOrders.filter(isRevenue).reduce((s, x) => s + x.total, 0))} lifetime</div></div></div>
-            <dl class="kv"><dt>Phone</dt><dd><a href="tel:${esc(o.customerPhone)}">${esc(o.customerPhone)}</a></dd><dt>Email</dt><dd><a href="mailto:${esc(o.customerEmail)}">${esc(o.customerEmail)}</a></dd><dt>Payment</dt><dd>Pay on delivery (Cash/UPI)</dd></dl>
+            <dl class="kv"><dt>Phone</dt><dd><a href="tel:${esc(o.customerPhone)}">${esc(o.customerPhone)}</a></dd><dt>Email</dt><dd><a href="mailto:${esc(o.customerEmail)}">${esc(o.customerEmail)}</a></dd><dt>Payment</dt><dd>Arranged by phone/WhatsApp before dispatch</dd></dl>
           </div>
           <div class="panel"><div class="panel-head"><h3>Ship to</h3><button class="btn btn-xs btn-ghost" data-copyaddr>Copy</button></div>
             <p style="margin:0" data-addr>${esc(a.fullName)}<br>${addressText(a)}<br>${esc(a.phone)}</p></div>

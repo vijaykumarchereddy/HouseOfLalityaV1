@@ -67,7 +67,7 @@ export async function cartPage() {
       </div>
       <aside class="order-mini"><div class="card"><h3 class="card-title">Order summary</h3>${summaryHtml()}
         <a class="btn btn-block" href="/checkout" style="margin-top:18px">Proceed to checkout <span class="arrow"></span></a>
-        <div class="assure" style="grid-template-columns:1fr 1fr 1fr"><div>${icon("shield")}Secure<br>checkout</div><div>${icon("refresh")}Easy<br>exchange</div><div>${icon("wallet")}Pay on<br>delivery</div></div>
+        <div class="assure" style="grid-template-columns:1fr 1fr 1fr"><div>${icon("shield")}Secure<br>checkout</div><div>${icon("refresh")}Easy<br>exchange</div><div>${icon("wallet")}Payment before<br>dispatch</div></div>
       </div></aside>
     </div>`;
   };
@@ -172,7 +172,7 @@ export async function checkout() {
           <div><b style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Deliver to</b><p style="margin:6px 0 0">${esc(a.fullName)}<br>${addressText(a)}<br>${esc(a.phone)}</p><button class="link-underline" data-goto="2" style="font-size:11px;margin-top:8px">Edit</button></div>
         </div>
         <b style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Payment</b>
-        <div class="pay-opt" style="margin:10px 0 18px"><i>${icon("wallet")}</i><div><b>Pay on delivery — Cash / UPI</b><div class="muted" style="font-size:13px">Our team will contact you by phone or WhatsApp to confirm the payment before dispatching your order.</div></div></div>
+        <div class="pay-opt" style="margin:10px 0 18px"><i>${icon("wallet")}</i><div><b>Payment arranged personally by our team</b><div class="muted" style="font-size:13px">Our team will contact you by phone or WhatsApp before dispatch to confirm and arrange payment for your order.</div></div></div>
         <div class="field"><label>Note for our atelier (optional)</label><textarea class="textarea" data-note maxlength="500" placeholder="Gift wrap, delivery timing, fall & pico for saree…" style="min-height:80px">${esc(ctx.note)}</textarea></div>
         <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><button type="button" class="btn btn-outline" data-goto="2">Back</button><button class="btn btn-rose" data-place style="flex:1">Place order · ${inr(cartTotals().total)} <span class="arrow"></span></button></div>
         <p class="muted" style="font-size:12px;margin:14px 0 0">By placing this order you agree to our <a class="accent" href="/terms">terms</a> and <a class="accent" href="/shipping-returns">exchange policy</a>.</p>
@@ -287,7 +287,7 @@ export async function success({ params }) {
         <div class="story-points" style="grid-template-columns:repeat(3,1fr);margin:0">
           <div><b>1. Confirmation</b><span>We verify stock &amp; call/WhatsApp you on ${esc(order.customerPhone)}.</span></div>
           <div><b>2. Dispatch</b><span>Your pieces are quality-checked, packed &amp; shipped within 24–48 hrs.</span></div>
-          <div><b>3. Delivery</b><span>Pay ${inr(order.total)} by cash or UPI when it reaches you.</span></div>
+          <div><b>3. Payment &amp; delivery</b><span>Our team will contact you by phone/WhatsApp before dispatch to arrange payment.</span></div>
         </div>
       </div>
       <div class="card">
@@ -297,7 +297,7 @@ export async function success({ params }) {
           <div class="sum-row"><span>Subtotal</span><span>${inr(order.subtotal)}</span></div>
           ${order.discount ? `<div class="sum-row disc"><span>Coupon ${esc(order.couponCode || "")}</span><span>−${inr(order.discount)}</span></div>` : ""}
           <div class="sum-row"><span>Shipping</span><span>${order.shippingFee ? inr(order.shippingFee) : "Free"}</span></div>
-          <div class="sum-row total"><span>Total (pay on delivery)</span><span>${inr(order.total)}</span></div>
+          <div class="sum-row total"><span>Total</span><span>${inr(order.total)}</span></div>
         </div>
       </div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px">

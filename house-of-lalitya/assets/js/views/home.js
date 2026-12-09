@@ -29,12 +29,11 @@ export default async function home() {
   <section class="hero" data-hero>
     <div class="container">
       <div class="hero-top">
-        <h1 class="display hero-title" aria-label="Welcome to House of Lalitya. Where Every Outfit Tells a Beautiful Story!">
+        <h1 class="display hero-title" aria-label="Welcome to House of Lalitya.">
           <span class="line"><span>Welcome to House of Lalitya <span class="accent">💕</span></span></span>
-          <span class="line"><span>Where Every Outfit Tells a Beautiful Story!</span></span>
         </h1>
         <div class="hero-side reveal" style="--d:.3s">
-          <p>Handwoven Banarasi, Lucknowi chikankari and modern silhouettes — curated in Kavali for every chapter of your story.</p>
+          <p> where Every outfit tells a beautiful story!</p>
           <div class="stars-row">
             <div class="avatars"><span><img src="${IMG("cat_designer_kurtis-sm")}" alt=""></span><span><img src="${IMG("cat_floral_dresses-sm")}" alt=""></span><span><img src="${IMG("cat_chic_tops-sm")}" alt=""></span></div>
             <span><b>4.8 ★</b> loved by 1,200+ women</span>
@@ -170,7 +169,7 @@ export default async function home() {
     </div>
   </section>
 
-  <div class="band-wrap"><div class="band light" aria-hidden="true"><div class="track">${Array(2).fill(["Free shipping over " + inr(S.freeShippingThreshold), "7-day size exchange", "Pay on delivery", "WhatsApp styling help"].map((t) => `<span>${t}</span>`).join("")).join("")}</div></div></div>
+  <div class="band-wrap"><div class="band light" aria-hidden="true"><div class="track">${Array(2).fill(["Free shipping over " + inr(S.freeShippingThreshold), "7-day size exchange", "Payment arranged before dispatch", "WhatsApp styling help"].map((t) => `<span>${t}</span>`).join("")).join("")}</div></div></div>
 
   <section class="section">
     <div class="container">
@@ -225,7 +224,7 @@ export default async function home() {
       <div class="perk"><i>${icon("sparkle")}</i><div><b>Artisanal craft</b><span>Authentic handloom &amp; zardozi</span></div></div>
       <div class="perk"><i>${icon("truck")}</i><div><b>Pan-India delivery</b><span>Free above ${inr(S.freeShippingThreshold)}</span></div></div>
       <div class="perk"><i>${icon("refresh")}</i><div><b>${S.returnDays}-day exchange</b><span>Effortless size swaps</span></div></div>
-      <div class="perk"><i>${icon("wallet")}</i><div><b>Pay on delivery</b><span>Cash or UPI at your door</span></div></div>
+      <div class="perk"><i>${icon("wallet")}</i><div><b>Personal payment confirmation</b><span>Our team contacts you before dispatch</span></div></div>
     </div>
   </section>
 

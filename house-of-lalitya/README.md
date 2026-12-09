@@ -1,7 +1,7 @@
 # House of Lalitya — Shopping Website (Vercel + Supabase)
 
 Ladies' fashion & heritage boutique. **GitHub → Vercel** (hosting) + **Supabase** (database, logins, image storage). No build step.
-No payment gateway: customers place an order → **Awaiting confirmation** → the **admin accepts it** (order confirmed) → packed → shipped → delivered. Payment is cash/UPI on delivery.
+No payment gateway: customers place an order → **Awaiting confirmation** → the **admin accepts it** (order confirmed) → packed → shipped → delivered. Our team contacts the customer by phone/WhatsApp before dispatch to confirm and arrange payment.
 
 ## What's inside
 

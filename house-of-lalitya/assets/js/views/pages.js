@@ -85,7 +85,7 @@ const policy = (title, label, body) => async () => ({ title, html: `${head("Poli
 export const shipping = policy("Shipping & returns", "Shipping & returns", `
   <h2>Shipping</h2>
   <p>We deliver across India. Orders are reviewed and confirmed by our team (usually within a few hours), then dispatched within 24–48 hours.</p>
-  <ul><li>Free shipping on orders above ${inr(S.freeShippingThreshold)}; otherwise a flat ${inr(S.shippingFee)}.</li><li>Metro cities: 2–4 working days. Rest of India: 4–7 working days.</li><li>Payment is collected on delivery — cash or UPI.</li></ul>
+  <ul><li>Free shipping on orders above ${inr(S.freeShippingThreshold)}; otherwise a flat ${inr(S.shippingFee)}.</li><li>Metro cities: 2–4 working days. Rest of India: 4–7 working days.</li><li>Our team will contact you by phone or WhatsApp before dispatch to confirm and arrange payment.</li></ul>
   <h2>Exchanges &amp; returns</h2>
   <p>We offer a ${S.returnDays}-day size exchange from the date of delivery for unworn, unwashed pieces with original tags and packaging.</p>
   <ul><li>Request an exchange from <a class="accent" href="/account/orders">My orders</a> or WhatsApp us your order number.</li><li>Customised, altered, or intimate pieces (nightwear) are not eligible unless faulty.</li><li>If a piece arrives damaged, please share an unboxing video within 48 hours and we'll make it right.</li></ul>
@@ -103,13 +103,13 @@ export const terms = policy("Terms & conditions", "Terms", `
   <p>By using this website and placing an order you agree to these terms.</p>
   <h3>Orders</h3><p>Placing an order is an offer to purchase. An order is confirmed only when our team accepts it; we may decline an order (for example, if a piece is out of stock), in which case you won't be charged.</p>
   <h3>Pricing</h3><p>All prices are in Indian Rupees and include applicable GST. We make every effort to display accurate prices and colours; handcrafted pieces may vary slightly.</p>
-  <h3>Payment</h3><p>Payment is collected on delivery by cash or UPI.</p>
+  <h3>Payment</h3><p>After you place an order, our team will contact you by phone or WhatsApp before dispatch to confirm and arrange payment.</p>
   <h3>Intellectual property</h3><p>All images, designs and content on this site belong to ${esc(S.name)} and may not be reused without permission.</p>
   <h3>Contact</h3><p>${esc(S.address)} · ${esc(S.email)}</p>`);
 
 export async function faq() {
   const qa = [
-    ["How do I pay?", "There's no online payment — you pay by cash or UPI when your order is delivered. Our team confirms every order by phone/WhatsApp first."],
+    ["How do I pay?", "Our team will contact you by phone or WhatsApp after you place the order. We will confirm your order and arrange the payment method before dispatch."],
     ["When will my order be confirmed?", "Usually within a few hours (Mon–Sat). You'll see the status change from “Awaiting confirmation” to “Confirmed” in My orders."],
     ["How do I find my size?", "Every product page has a size guide with bust, waist and hip measurements in inches. Between sizes? Choose the larger one, or WhatsApp our stylist."],
     ["Can I exchange a piece?", `Yes — within ${S.returnDays} days of delivery for unworn pieces with tags. Request it from My orders.`],
